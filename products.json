@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1001,
+    "title": "Cat Food, 25lb bag",
+    "description": "A 25 pound bag of <em>irresistible</em>, organic goodness for your cat.",
+    "price": 2000,
+    "image": "images/cat-food.jpg",
+    "availableInventory": 10,
+    "ratings": 3
+  },
+  {
+    "id": 1002,
+    "title": "Dog Food",
+    "description": "A 25 pound bag of <em>irresistible</em>, organic goodness for your dog.",
+    "price": 1000,
+    "image": "images/dog-food.jpg",
+    "availableInventory": 10,
+    "ratings": 4
+  },
+  {
+    "id": 1003,
+    "title": "Human Food",
+    "description": "A 25 pound bag of <em>irresistible</em>, organic goodness for your human.",
+    "price": 5000,
+    "image": "images/dog-food.jpg",
+    "availableInventory": 10,
+    "ratings": 5
+  },
+  {
+    "id": 1004,
+    "title": "Someone's Food",
+    "description": "A 25 pound bag of <em>irresistible</em>, organic goodness for your someone.",
+    "price": 6000,
+    "image": "images/dog-food.jpg",
+    "availableInventory": 10,
+    "ratings": 3
+  },
+  {
+    "id": 1005,
+    "title": "Someone else's Food",
+    "description": "A 25 pound bag of <em>irresistible</em>, organic goodness for your someone else.",
+    "price": 500,
+    "image": "images/dog-food.jpg",
+    "availableInventory": 10,
+    "ratings": 4
+  }
+]
